@@ -1,0 +1,94 @@
+# 🤟 Hand Sign Detection App
+
+An Android app built with MIT App Inventor that detects and classifies 
+hand signs (A, B, C, D) in real time using a Google Teachable Machine 
+ML model.
+
+---
+
+## 📌 What the App Does
+
+This app uses your phone's camera (via a WebViewer) to capture live 
+video and classify hand signs using a pre-trained Teachable Machine 
+Image Classifier model. When the user presses the button, the app:
+
+1. Starts classifying the video feed in real time
+2. Detects hand signs for letters: **A, B, C, D**
+3. Displays the **confidence percentage** for each sign on screen
+4. Shows status messages like "Ready", "Classification in Progress", 
+   and "Classified"
+
+The ML model is hosted at:  
+🔗 https://teachablemachine.withgoogle.com/models/j9brYTukI/
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots of your app here after taking them on your phone.
+
+Steps:
+1. Run the app using MIT AI2 Companion
+2. Take screenshots
+3. Upload them to a `/screenshots` folder in this repo
+4. Reference them like this:
+
+```markdown
+![Home Screen](screenshots/home.png)
+![Detection Result](screenshots/result.png)
+```
+
+---
+
+## 📥 How to Import into MIT App Inventor
+
+1. Download `Hand_sign.aia` from this repository
+2. Go to [MIT App Inventor](https://appinventor.mit.edu) and sign in
+3. Click **Projects** → **Import project (.aia) from my computer**
+4. Select the downloaded `Hand_sign.aia` file and click **OK**
+5. The project will open with all blocks and components ready!
+
+> ⚠️ Make sure you have internet access — the ML model loads from 
+> Google Teachable Machine online.
+
+---
+
+## ✨ Features & Components Used
+
+| Component | Purpose |
+|---|---|
+| 📷 **WebViewer** | Streams live camera video for classification |
+| 🤖 **Teachable Machine Image Classifier** | Classifies hand signs using a custom ML model |
+| 🏷️ **Labels (A, B, C, D)** | Display confidence % for each detected hand sign |
+| 🔘 **Button** | Triggers the hand sign classification |
+| 📊 **Status Label** | Shows current state (Ready / In Progress / Classified) |
+
+---
+
+## 🧠 ML Model Info
+
+- **Platform:** Google Teachable Machine
+- **Type:** Image Classification
+- **Classes Detected:** A, B, C, D (hand signs)
+- **Model URL:** https://teachablemachine.withgoogle.com/models/j9brYTukI/
+
+---
+
+## 🛠️ Built With
+
+- [MIT App Inventor](https://appinventor.mit.edu)
+- [Teachable Machine Image Classifier Extension](https://github.com/ufsc-gqs/teachable-machine-image-classifier-appinventor)
+- [Google Teachable Machine](https://teachablemachine.withgoogle.com)
+
+---
+
+## 👩‍💻 Developer
+
+**Harshita Gangul**  
+Built with MIT App Inventor (ai_harshitagangul)
+
+---
+
+## 📃 License
+
+This project is open source and free to use for educational purposes.
